@@ -1,62 +1,62 @@
 {
-  "startTime": "2026-11-26T11:00:00Z",
-  "endTime": "2026-12-03T11:00:00Z",
+  "startTime": "2026-12-03T11:00:00Z",
+  "endTime": "2026-12-10T11:00:00Z",
   "variants": [
     {
       "type": "Deep Dive",
-      "name": "Gunner's Shelter",
-      "biome": "Sandblasted Corridors",
-      "seed": 1767869970,
+      "name": "Karl's Summit",
+      "biome": "Salt Pits",
+      "seed": 1171055602,
       "stages": [
         {
           "id": 1,
-          "primary": "Egg x6",
-          "secondary": "Mule x2",
-          "anomaly": null,
-          "warning": "Shield Disruption"
-        },
-        {
-          "id": 2,
-          "primary": "On-Site Refining",
+          "primary": "Dreadnought x2 (D+T)",
           "secondary": "Black Box",
           "anomaly": null,
           "warning": null
         },
         {
-          "id": 3,
+          "id": 2,
           "primary": "Egg x6",
-          "secondary": "Black Box",
+          "secondary": "Morkite x150",
           "anomaly": null,
-          "warning": "Pit Jaw Colony"
+          "warning": "Lethal Enemies"
+        },
+        {
+          "id": 3,
+          "primary": "Morkite x200",
+          "secondary": "Mule x2",
+          "anomaly": null,
+          "warning": "Mactera Plague"
         }
       ]
     },
     {
       "type": "Elite Deep Dive",
-      "name": "Stinking Shaft",
-      "biome": "Glacial Strata",
-      "seed": 2349766147,
+      "name": "Fragile Digs",
+      "biome": "Ossuary Depths",
+      "seed": 3562671059,
       "stages": [
         {
           "id": 1,
-          "primary": "Egg x4",
+          "primary": "Escort Duty",
           "secondary": "Morkite Well x1",
-          "anomaly": null,
-          "warning": "Rival Presence"
+          "anomaly": "Critical Weakness",
+          "warning": "High Gravity"
         },
         {
           "id": 2,
-          "primary": "Mule x3",
-          "secondary": "Resinite Mass x1",
+          "primary": "Morkite x200",
+          "secondary": "Crystal Scan x2",
           "anomaly": null,
-          "warning": null
+          "warning": "Swarmageddon"
         },
         {
           "id": 3,
-          "primary": "Egg x6",
-          "secondary": "Resinite Mass x1",
-          "anomaly": "Blood Sugar",
-          "warning": "Exploder Infestation"
+          "primary": "On-Site Refining",
+          "secondary": "Crystal Scan x2",
+          "anomaly": null,
+          "warning": "Elite Threat"
         }
       ]
     }
