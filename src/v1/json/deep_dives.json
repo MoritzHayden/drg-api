@@ -1,62 +1,62 @@
 {
-  "startTime": "2026-12-03T11:00:00Z",
-  "endTime": "2026-12-10T11:00:00Z",
+  "startTime": "2026-12-10T11:00:00Z",
+  "endTime": "2026-12-17T11:00:00Z",
   "variants": [
     {
       "type": "Deep Dive",
-      "name": "Karl's Summit",
-      "biome": "Salt Pits",
-      "seed": 1171055602,
+      "name": "Creeping Prize",
+      "biome": "Fungus Bogs",
+      "seed": 4010918003,
       "stages": [
         {
           "id": 1,
-          "primary": "Dreadnought x2 (D+T)",
-          "secondary": "Black Box",
+          "primary": "On-Site Refining",
+          "secondary": "Egg x2",
           "anomaly": null,
           "warning": null
         },
         {
           "id": 2,
-          "primary": "Egg x6",
-          "secondary": "Morkite x150",
+          "primary": "Dreadnought x2 (H+T)",
+          "secondary": "Egg x2",
           "anomaly": null,
           "warning": "Lethal Enemies"
         },
         {
           "id": 3,
-          "primary": "Morkite x200",
-          "secondary": "Mule x2",
+          "primary": "Egg x6",
+          "secondary": "Resinite Mass x1",
           "anomaly": null,
-          "warning": "Mactera Plague"
+          "warning": "Pit Jaw Colony"
         }
       ]
     },
     {
       "type": "Elite Deep Dive",
-      "name": "Fragile Digs",
-      "biome": "Ossuary Depths",
-      "seed": 3562671059,
+      "name": "Coward's Retreat",
+      "biome": "Magma Core",
+      "seed": 4130055417,
       "stages": [
         {
           "id": 1,
-          "primary": "Escort Duty",
-          "secondary": "Morkite Well x1",
-          "anomaly": "Critical Weakness",
+          "primary": "Dreadnought x2 (H+T)",
+          "secondary": "Resinite Mass x1",
+          "anomaly": null,
           "warning": "High Gravity"
         },
         {
           "id": 2,
-          "primary": "Morkite x200",
-          "secondary": "Crystal Scan x2",
+          "primary": "Mule x2",
+          "secondary": "Morkite Well x1",
           "anomaly": null,
           "warning": "Swarmageddon"
         },
         {
           "id": 3,
-          "primary": "On-Site Refining",
-          "secondary": "Crystal Scan x2",
+          "primary": "Egg x4",
+          "secondary": "Resinite Mass x1",
           "anomaly": null,
-          "warning": "Elite Threat"
+          "warning": "Pit Jaw Colony"
         }
       ]
     }
