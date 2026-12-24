@@ -1,62 +1,62 @@
 {
-  "startTime": "2026-12-17T11:00:00Z",
-  "endTime": "2026-12-24T11:00:00Z",
+  "startTime": "2026-12-24T11:00:00Z",
+  "endTime": "2026-12-31T11:00:00Z",
   "variants": [
     {
       "type": "Deep Dive",
-      "name": "Sharp Helix",
-      "biome": "Hollow Bough",
-      "seed": 2154598784,
+      "name": "Fast Cellar",
+      "biome": "Radioactive Exclusion Zone",
+      "seed": 577852060,
       "stages": [
         {
           "id": 1,
-          "primary": "Dreadnought x2 (H+T)",
-          "secondary": "Crystal Scan x2",
-          "anomaly": "Volatile Guts",
-          "warning": null
+          "primary": "Morkite x225",
+          "secondary": "Black Box",
+          "anomaly": null,
+          "warning": "Exploder Infestation"
         },
         {
           "id": 2,
           "primary": "Escort Duty",
-          "secondary": "Crystal Scan x2",
+          "secondary": "Egg x2",
           "anomaly": null,
-          "warning": "Elite Threat"
+          "warning": null
         },
         {
           "id": 3,
-          "primary": "Morkite x200",
-          "secondary": "Dreadnought x1 (H)",
-          "anomaly": null,
-          "warning": "Parasites"
+          "primary": "Aquarq x7",
+          "secondary": "Black Box",
+          "anomaly": "Volatile Guts",
+          "warning": "Low Oxygen"
         }
       ]
     },
     {
       "type": "Elite Deep Dive",
-      "name": "Mild Anvil",
-      "biome": "Fungus Bogs",
-      "seed": 3272146115,
+      "name": "Outrageous Cemetery",
+      "biome": "Crystalline Caverns",
+      "seed": 464911138,
       "stages": [
         {
           "id": 1,
-          "primary": "On-Site Refining",
-          "secondary": "Egg x2",
+          "primary": "Egg x6",
+          "secondary": "Resinite Mass x1",
           "anomaly": null,
-          "warning": "Regenerative Bugs"
+          "warning": "High Gravity"
         },
         {
           "id": 2,
-          "primary": "Aquarq x7",
+          "primary": "Crystal Scan x5",
           "secondary": "Black Box",
           "anomaly": null,
-          "warning": "Pit Jaw Colony"
+          "warning": "Cave Leech Cluster"
         },
         {
           "id": 3,
-          "primary": "On-Site Refining",
-          "secondary": "Crystal Scan x2",
-          "anomaly": "Critical Weakness",
-          "warning": "Duck and Cover"
+          "primary": "Aquarq x10",
+          "secondary": "Morkite Well x1",
+          "anomaly": "Blood Sugar",
+          "warning": null
         }
       ]
     }
